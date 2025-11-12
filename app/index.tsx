@@ -12,7 +12,7 @@ export const PLACEHOLDER_VIDEO_URI =
 export default function Index() {
   const theme = useTheme();
 
-  return (  
+  return (
     <SafeAreaView
       className="flex-1"
       style={{ backgroundColor: theme.colors.background }}
@@ -25,8 +25,10 @@ export default function Index() {
           Monitor de Câmeras
         </Text>
 
-        {/* <CameraCard cameraName="Garagem" streamUri={PLACEHOLDER_VIDEO_URI} /> */}
-        <CameraCard cameraName="Área de churrasco" streamUri={CAMERA_URI} />
+        <CameraCard
+          cameraName="Área de churrasco"
+          streamUri={PLACEHOLDER_VIDEO_URI}
+        />
       </View>
     </SafeAreaView>
   );
