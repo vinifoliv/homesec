@@ -12,7 +12,7 @@ export const PLACEHOLDER_VIDEO_URI =
 export default function Index() {
   const theme = useTheme();
 
-  return (
+  return (  
     <SafeAreaView
       className="flex-1"
       style={{ backgroundColor: theme.colors.background }}
